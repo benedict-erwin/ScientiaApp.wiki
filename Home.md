@@ -20,7 +20,15 @@ FrontEnd menggunakan jquery dan bootstrap yang sudah familiar dikalangan develop
 * Pencarian
 
 ## Kebutuhan Sistem
-* Minimal versi PHP 7.0
+* PHP versi 7.0 atau lebih
 * Database Mysql/MariaDB
 * Redis Server (opsional)
 * Composer (opsional)
+
+## Instalasi
+* Download atau clone repositori ini pada webserver Anda
+```
+git clone git@github.com:benedict-erwin/ScientiaApp.git
+```
+* Buka browser dan arahkan ke http://ip-server-anda/lokasi-folder-scientiaapp/public/install/
+* Ikuti panduan pada wizard instalasi
