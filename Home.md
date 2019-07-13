@@ -9,8 +9,18 @@ Menggunakan pendekatan pemisahan antara data (BackEnd) dan tampilan (FrontEnd), 
 BackEnd menggunakan model RESTful Web API dengan JWT sebagai otorisasinya sehingga memudahkan integrasi dengan platform lain (mobile/desktop).
 FrontEnd menggunakan jquery dan bootstrap yang sudah familiar dikalangan developer.
 
-
-# Fitur
-* User & Role Management
-* Access Controll Management
+## Fitur
+* Pengaturan Role / User group
+* Pengaturan User
+* Pengaturan Group menu
+* Pengaturan Menu
+* Pengaturan Hak akses
 * CRUD Generator
+* Auditlog / Log aktivitas user
+* Pencarian
+
+## Kebutuhan Sistem
+* Minimal versi PHP 7.0
+* Database Mysql/MariaDB
+* Redis Server (opsional)
+* Composer (opsional)
