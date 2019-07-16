@@ -1,3 +1,6 @@
+### PERHATIAN
+Sebelumnya silakan cek **max_execution_time** di php.ini Anda. Hal ini dikarenakan installer ini akan melakukan download dependensi sehingga diperlukan waktu yang lebih lama dari setingan default yang hanya 30 detik.   
+Coba tambahkan menjadi 300 atau lebih. Setelah instalasi selesai Anda bisa mengembalikannya ke setingan default.  
 * Download atau clone repositori ini pada webserver Anda
 ```
 git clone git@github.com:benedict-erwin/ScientiaApp.git
