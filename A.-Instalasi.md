@@ -17,6 +17,7 @@ git clone git@github.com:benedict-erwin/ScientiaApp.git
 
 * Step 3: Web Apps Configuration
 ![Web Apps Configuration](https://github.com/benedict-erwin/ScientiaApp/blob/master/screenshoot/Screenshot-04.png)
+Jika Anda menggunakan localhost, gunakan ip 127.0.0.1 sebagai nama domain Anda pada **Base Url**  
 
 * Step 4: Installation
 ![Installation](https://github.com/benedict-erwin/ScientiaApp/blob/master/screenshoot/Screenshot-05.png)
