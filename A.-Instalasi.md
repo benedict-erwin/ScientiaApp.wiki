@@ -3,7 +3,7 @@ Sebelumnya silakan cek **max_execution_time** di php.ini Anda. Hal ini dikarenak
 Coba tambahkan menjadi 300 atau lebih. Setelah instalasi selesai Anda bisa mengembalikannya ke setingan default.  
 * Download atau clone repositori ini pada webserver Anda
 ```
-git clone git@github.com:benedict-erwin/ScientiaApp.git
+git clone https://github.com/benedict-erwin/ScientiaApp.git
 ```
 * Buka browser dan arahkan ke http://ip-server-anda/lokasi-folder-scientiaapp/public/install/
 * Intro
